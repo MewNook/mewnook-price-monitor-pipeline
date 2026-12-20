@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & Local Data
+.env
+.env.*
+!.env.example
+data/*.db
+data/*.sqlite3
+output/*.csv
+output/*.xlsx
+output/*.json
+
+# Frontend
+dashboard/node_modules/
+dashboard/dist/
+*.local
+.DS_Store

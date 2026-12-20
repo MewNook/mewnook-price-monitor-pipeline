@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'IBM Plex Sans Thai', 'Plus Jakarta Sans', system-ui, sans-serif;
+    overflow-x: clip;
+  }
+  :focus-visible {
+    outline: 2px solid var(--mn-accent, #5CC4A9);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .btn {
+    height: auto !important;
+    min-height: 2.5rem;
+    padding-top: 0.45rem;
+    padding-bottom: 0.45rem;
+    white-space: normal;
+    line-height: 1.38;
+    text-align: center;
+  }
+  .btn-sm {
+    height: auto !important;
+    min-height: 2.15rem;
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+    line-height: 1.35;
+  }
+  .btn-xs {
+    height: auto !important;
+    min-height: 1.75rem;
+    padding-top: 0.22rem;
+    padding-bottom: 0.22rem;
+    line-height: 1.35;
+  }
+  .btn-square {
+    height: 2.15rem !important;
+    width: 2.15rem !important;
+    min-height: 2.15rem !important;
+    padding: 0 !important;
+  }
+  .badge {
+    height: auto !important;
+    min-height: 1.35rem;
+    padding-top: 0.15rem;
+    padding-bottom: 0.15rem;
+    line-height: 1.35;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+[data-theme='mewnook-dark'] {
+  --mn-accent: #5CC4A9;
+  --mn-blush: #EBA89B;
+  --mn-muted: #A4ADB8;
+  --mn-border: #313740;
+  --mn-card: #20242A;
+  --mn-bg: #16191D;
+}
+
+[data-theme='mewnook-light'] {
+  --mn-accent: #2D7A67;
+  --mn-blush: #A84B3E;
+  --mn-muted: #525B64;
+  --mn-border: #E4E0D8;
+  --mn-card: #F2F0EB;
+  --mn-bg: #FAF9F6;
+}
+
+.mn-muted {
+  color: var(--mn-muted);
+}
+
+.mn-card {
+  background-color: var(--mn-card);
+  border: 1px solid var(--mn-border);
+  overflow: hidden;
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
